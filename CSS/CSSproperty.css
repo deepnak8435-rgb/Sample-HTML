@@ -1,0 +1,45 @@
+/* FONT FAMILY */
+#one{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+/* font size */
+.two{
+    font-size: large;
+}
+/* font weight */
+.three{
+    font-weight: 800;
+}
+/* font style */
+/* italic and oblique property will be almost same */
+.four{
+    font-style: oblique;
+}
+
+/* text property */
+/* color */
+#p1{
+    color: red;
+}
+/* text align */
+.p2{
+    text-align: center;
+}
+/* text decoration */
+.p3{
+    text-decoration:overline;
+      line-height: inherit;
+}
+
+/* backgrounf properties */
+body{
+    background-color: beige;
+}
+.div{
+    /* inside the css add image of the background by using the url */
+    background-image:url(image.png);
+    background-size:contain;
+    background-repeat:no-repeat;
+    background-position:top;
+}
+
